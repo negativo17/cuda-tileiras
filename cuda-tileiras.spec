@@ -8,7 +8,7 @@
 
 Name:           %(echo %real_name | tr '_' '-')
 Epoch:          1
-Version:        13.5.37
+Version:        13.5.79
 Release:        1%{?dist}
 Summary:        NVIDIA CUDA TileIR
 License:        CUDA Toolkit
@@ -48,6 +48,9 @@ install -p -m 0755 -D bin/tileiras %{buildroot}%{_bindir}/tileiras
 %{_bindir}/tileiras
 
 %changelog
+* Fri Dec 11 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.79-1
+- Update to 13.5.79.
+
 * Sat Nov 28 2026 Simone Caronni <negativo17@gmail.com> - 1:13.5.37-1
 - Update to 13.5.37.
 
